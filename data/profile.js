@@ -20,7 +20,7 @@ const profileData = {
     intro: `Insightful Information Technology Manager / Systems Engineer with 20 years of IT leadership experience, including oversight of enterprise infrastructure, application support, and security services. Dedicated to customer satisfaction with focused delivery of technical solutions. Proven leader in directing operations, maintenance, and support of complex distributed systems. Develops creative business solutions, leveraging diverse methodologies and delivering engineering solutions for leading organizations. Highly adept in requests for proposal development, technology needs assessments, and staff training. Recently focused on implementing AI-driven solutions across Azure and AWS platforms, including intelligent automation, document processing, and generative AI integrations.`,
     contact: {
       email: "psyunix [at] gmail [dot] com", // Obfuscated for scraping protection; normalized in JS
-      phone: "+1 808 two84 zero 781", // Obfuscated; JS will only link if enough digits
+      phone: "808 - 000 000",
       address: "Honolulu, Hawaii, USA",
     },
   },
@@ -112,15 +112,17 @@ const profileData = {
       location: "Honolulu, Hawaii, USA",
       title: "IT Systems Specialist",
       date: "2025 - Present",
-      skills: ["Linux", "Windows Server", "VMware vSphere", "vCenter", "SAN/NAS", "Enterprise Backup", "Automation"],
+      skills: ["AWS", "Linux", "Windows Server", "VMware vSphere", "vCenter", "Terraform", "Ansible", "IAM", "SAN/NAS", "Enterprise Backup", "Automation"],
       details: [
         "Install, configure, and maintain enterprise Linux and Windows operating systems supporting Information Technology Services (ITS) mission-critical projects.",
+        "Provision and administer AWS cloud infrastructure (EC2, S3, VPC, IAM) for university-wide cloud services and ITS workloads.",
+        "Manage hybrid cloud integration and secure network connectivity between on-premises VMware datacenters and AWS cloud environments.",
         "Administer VMware vSphere hypervisors, vCenter management systems, and enterprise server storage management software supporting ITS virtualization infrastructure.",
         "Provision and maintain high-performance server and storage hardware underlying university-wide virtualization infrastructure.",
-        "Directly execute enterprise backup operations to safeguard and restore virtual machines, databases, and critical filesystem data.",
-        "Proactively monitor availability and performance of systems infrastructure, ensuring rapid incident resolution and high uptime.",
-        "Develop, document, and standardize operating procedures (SOPs) for Linux and Windows systems lifecycle management.",
-        "Design and script automation tooling to streamline routine administration and enhance overall infrastructure reliability.",
+        "Directly execute enterprise and AWS cloud backup, storage, and disaster recovery operations to safeguard and restore virtual machines, databases, and critical filesystem data.",
+        "Proactively monitor availability and performance across on-premises and AWS infrastructure (CloudWatch), ensuring rapid incident resolution and high uptime.",
+        "Develop, document, and standardize operating procedures (SOPs) for Linux, Windows, and cloud systems lifecycle management.",
+        "Automate cloud and on-premises infrastructure provisioning and routine administration using Infrastructure-as-Code (Terraform, Ansible) and custom scripting.",
         "Serve as Designated Responsible Individual (DRI) on-call to triage incidents, manage system degradation, and enforce security errata patching.",
       ],
     },
